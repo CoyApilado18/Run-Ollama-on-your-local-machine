@@ -29,11 +29,12 @@ This project took me approximately an hour that includes understanding the conce
 
 ## Installing Ollama for Local AI
 
-In this step, I'm going to Ollama, a tool that let's me run Large Language Models (LLM) directly on my machine. Running LLM locally means no API costs, complete privacy and the ability to work offline.
+In this step, I'm going to install Ollama, a tool that let's me run Large Language Models (LLM) directly on my machine. Running LLM locally means no API costs, complete privacy and the ability to work offline.
 
 ![Installing Ollama for Local AI](https://nextwork.ai/thankful_indigo_wise_blackberry/uploads/d29b3139-ab79-5c60-adc3-7ab2d8545479_h4n8k2m6)
 
-OS: Windows 11 - Windows Subsystem Linux (WSL)  
+
+OS for this project: Windows 11 - Windows Subsystem Linux (WSL)  
 
 Installing Ollama natively inside WSL works perfectly, but you need to know how it interacts with your existing Windows install:  
 
@@ -115,9 +116,9 @@ The AI couldn't answer because qwen2.5 are trained on general knowledge from the
 
 The best analogy that I can illustrate is that, think of you (the AI model) while taking an exam, uses an open-book or your notes (which is RAG) to referenece with to get answers for your exam questions.
 
-## Creating a Custom AI Persona
+## Creating a Custom AI Persona (see modelfiles/Modelfile)
 
-In this project extension, I created a persona called "coding-tutor". It behaves differently from the other models (qwen & gemma) as coding-tutor responded exactly as I defined in my system prompt as its persona.
+In this project extension, I created a persona called `coding-tutor`. It behaves differently from the other models (Qwen & Gemma) as my custom AI `coding-tutor` responded exactly as I defined in my `system prompt` as its persona.
 
 `gemma3` model responded with a straight-forward detailed answer while `coding-tutor`(my custom AI persona) responded with a friendly greeting, used simple language and analogies, broke down explanation step-by-step ang gives an encouragement response at the end. This was exactly the response I expected based on the custom persona I set in its system prompt.
 
