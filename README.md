@@ -131,22 +131,23 @@ I did this project today to learn how OLLAMA works and understand RAG. Another s
 
 `NOTES:` 
 
-💡 Each new chat
+💡 Each new chat  
 Each ollama run session starts fresh with no memory of previous conversations. This is important to know, local AI models don't retain context between sessions unless you build that capability yourself.  
 
-💡 What's the difference between system prompts and RAG?
+💡 What's the difference between system prompts and RAG?  
 `System prompts` define how an AI behaves. `RAG` helps define what an AI knows. Together, they let you build powerful, customized AI applications.  
 
-💡 Modelfile Syntax (Custom AI Persona)
+💡 Modelfile Syntax (Custom AI Persona)  
 A `Modelfile` is a simple text file that tells Ollama how to create a custom model. It specifies a base model and any customizations like system prompts.  
 
-`FROM` specifies the base model to build on. 
-`SYSTEM` defines the system prompt that shapes all responses. 
+`FROM` specifies the base model to build on.  
+`SYSTEM` defines the system prompt that shapes all responses.   
 The triple quotes `"""` allow multi-line prompts.  
 
-💡We switched models (`Qwen2.5-0.5B` and `Gemma 3:1B`) for these reasons:
-You absolutely can create a system prompt for Qwen the first AI model we used.
-Almost every modern AI model supports custom system prompts to shape its persona. We only switch to different models to get other unique advantages:  
+💡We switched models (`Qwen2.5-0.5B` and `Gemma 3:1B`) for these reasons:  
+You absolutely can create a system prompt for Qwen the first AI model we used. Almost every modern AI model supports custom system prompts to shape its persona.  
+
+We only switch to different models to get other unique advantages:  
 - Strengths: One model might be better at writing code, while another is better at translation.
 - Licensing: Companies choose models based on their legal usage terms.
 - Efficiency: Some models run much faster or use less memory on your hardware.  
