@@ -152,10 +152,11 @@ Each ollama run session starts fresh with no memory of previous conversations. T
 💡 What's the difference between system prompts and RAG?  
 `System prompts` define how an AI behaves. `RAG` helps define what an AI knows. Together, they let you build powerful, customized AI applications.  
 
-💡 Modelfile Syntax (Custom AI Persona)  
+💡 Modelfile (Custom AI Persona)  
 A `Modelfile` is a simple text file that tells Ollama how to create a custom model. It specifies a base model and any customizations like system prompts.  
 
-`FROM` specifies the base model to build on.  
+- Modelfile Syntax (Custom AI Persona)  
+ `FROM` specifies the base model to build on.  
 `SYSTEM` defines the system prompt that shapes all responses.   
 The triple quotes `"""` allow multi-line prompts.  
 
